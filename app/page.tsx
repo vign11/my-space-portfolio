@@ -425,7 +425,7 @@ export default function Home() {
       </div>
 
       <div className="absolute top-4 md:top-6 right-4 md:right-6 text-white bg-white/10 px-3 py-2 rounded-xl text-xs md:text-sm">
-        🧠 Earth Satellite = Resume
+        Click on the satellite to view my resume
       </div>
 
       {!selected && (
